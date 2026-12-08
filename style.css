@@ -67,11 +67,6 @@ h1, h2, h3 { font-family: "Source Serif 4", Georgia, serif; line-height: 1.25; m
 .links li, .links a { display: flex; align-items: center; gap: 10px; }
 .links svg { width: 18px; height: 18px; fill: currentColor; flex: none; color: var(--muted); }
 .links .muted { color: var(--muted); }
-.status {
-  margin-top: 20px; padding: 10px 12px; font-size: .85rem; border-radius: 10px;
-  background: var(--chip); color: var(--text); display: flex; gap: 10px; align-items: baseline;
-}
-.dot { width: 8px; height: 8px; border-radius: 50%; background: #2fa66a; flex: none; transform: translateY(-1px); }
 
 /* content */
 .content { min-width: 0; }
@@ -131,7 +126,6 @@ footer { color: var(--muted); font-size: .82rem; padding-top: 8px; }
   .profile { position: static; text-align: center; }
   .profile img { max-width: 180px; margin: 0 auto; }
   .links { justify-items: center; }
-  .status { justify-content: center; }
   .topbar nav a:not([href$=".pdf"]) { display: none; }
 }
 @media (max-width: 560px) {
