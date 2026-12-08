@@ -70,6 +70,7 @@
         <h2>News</h2>
         <ul class="news">
           <li><time>Sep 2026</time><span>Started the M.Eng. in ECE (Data Science &amp; ML) at the University of Michigan.</span></li>
+          <li><time>Jun 2026</time><span>Wrapped up the AI bid-evaluation platform at Zhifei Group; it passed all 67 acceptance criteria and is in production.</span></li>
           <li><time>Jun 2026</time><span>Graduated from Sichuan University with a B.E. in Computer Science and Technology.</span></li>
           <li><time>Nov 2025</time><span>Received the First-Class Scholarship of Sichuan University.</span></li>
           <li><time>Aug 2025</time><span>National 3rd Prize, China Collegiate Computer Design Competition (smart IoT door lock).</span></li>
@@ -143,6 +144,17 @@
       <section id="experience">
         <h2>Experience</h2>
         <div class="entry">
+          <div class="head"><h3>Zhifei Group — AI Systems Engineer</h3><span class="date">Dec 2025 – Jun 2026</span></div>
+          <p class="sub">AI Bid Evaluation &amp; Compliance Auditing Platform · in production, 67/67 acceptance criteria passed</p>
+          <p>Built an enterprise platform that audits construction tender and bid documents, often hundreds of
+            scanned pages each. It orchestrates 10+ LLM/VLM workflows and pairs them with deterministic PyMuPDF layout
+            parsing and rule-based checks to verify 30+ compliance items per bid. I engineered a fault-tolerant
+            multimodal OCR pipeline (async workers, token-bucket rate limiting, resumable checkpoints, MD5 caching)
+            and a 9-dimension cross-bid collusion detector based on Winnowing k-gram fingerprinting that produces
+            side-by-side similarity reports for auditors.</p>
+          <div class="tags"><span>Dify</span><span>Flask</span><span>PostgreSQL</span><span>Vue 3</span><span>VLM OCR</span><span>Docker</span></div>
+        </div>
+        <div class="entry">
           <div class="head"><h3>Zhifei Group — R&amp;D Intern, AI Engineering</h3><span class="date">Jul – Oct 2025</span></div>
           <p>Designed and built an LLM system that turns messy multimodal product data into complete listings for a
             large e-commerce client, fusing a local knowledge base, live web search and product APIs with stage-specific
@@ -201,7 +213,8 @@
         <dl class="skills">
           <dt>Programming</dt><dd>Python, C/C++, Java, C#, JavaScript, SQL</dd>
           <dt>ML &amp; data</dt><dd>PyTorch, TensorFlow, scikit-learn, pandas, NumPy, CLIP, GLIP, Grounding DINO, LLM fine-tuning, RAG</dd>
-          <dt>Visualization</dt><dd>Matplotlib, Seaborn, ECharts, D3.js, Tableau, Vue 3</dd>
+          <dt>Systems &amp; web</dt><dd>Flask, PostgreSQL, Redis, Docker, asyncio, Vue 3</dd>
+          <dt>Visualization</dt><dd>Matplotlib, Seaborn, ECharts, D3.js, Tableau</dd>
           <dt>Honors</dt><dd>First-Class Scholarship, SCU (2025) · Second-Class Scholarship, SCU (2023, 2024) · Gold Award, SCU round of China International College Students’ Innovation Competition (2024) · Provincial 3rd Prize, CUMCM (2023)</dd>
         </dl>
       </section>
