@@ -1,4 +1,4 @@
-# Personal website — Gengyan (Jason) Xia
+# Personal website — Gengyan Xia
 
 Plain HTML/CSS, no build step. Files:
 
